@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calci</title>
+    <style>
+        body{
+            text-align: center;
+            background-image: radial-gradient(purple,rgb(66, 20, 57));
+            display: grid;
+            justify-content: center;
+
+        }
+
+        .con{
+            width: auto;
+            height:400px;
+            background-color:black ;
+           
+            display: grid;
+            grid-template-columns: (4,1fr);
+            justify-content: center;
+            align-items: center;
+         
+            border-radius: 10px; 
+             border: 4px solid black;
+            padding: 8px;
+
+
+        }
+        .con button{
+            padding: 20px;
+            color: aliceblue;
+            background-color: rgb(77, 74, 74);
+            width: 30px;
+            height: 40px;
+            background-color:#222;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            font-size: 24px;
+            cursor: pointer;
+            
+        
+
+        }
+        #h{
+            background-color:brown;
+
+
+        }
+        #h:hover{
+            background-color: maroon;
+        }
+        #p{
+            background-color:seagreen;
+        }
+        #j{
+            background-color: orange;
+        }
+         #j:hover{
+            background-color: orange;
+         }
+        .display{
+            
+            
+         grid-column: span 4;
+         
+         height: 60px;
+         background-color:#222;
+         color:white;
+         font-size: 24px;
+         text-align: right;
+            padding: 15px;
+          border-radius: 5px;
+}
+ 
+
+
+
+
+
+        
+    </style>
+</head>
+<body>
+    <h2>Prform your simple calculations !!!</h2>
+    <div class="con">
+        
+        
+        <input type="number" class="display" placeholder="0">
+
+        
+        <button>9</button>
+        <button>8</button>
+        <button>7</button>
+        <button id="j">+</button>
+        <button >6</button>
+        <button>5</button>
+        <button>4</button>
+        <button id="j">-</button>
+        <button>3</button>
+        <button>2</button>
+        <button>1</button>
+        <button id="j">*</button>
+        <button id="p">C</button>
+        <button>0</button>
+        <button id="h">=</button>
+        <button id="j">%</button>
+        
+    
+    </div>
+</body>
+</html>
